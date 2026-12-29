@@ -15,9 +15,9 @@
 
 ### Projects
 
-<p><img src="assets/projects.svg" width="100%" alt="Projects: Polter, Lyre, RetroCam 98, FloodCare Mobile, TIL"/></p>
+<p><img src="assets/projects.svg" width="100%" alt="Projects: PANTARA (1st place Duluin Innovation Summit 2026), MilkGraph (2nd place PLAY IT! PLUS 2026), AquaSeq (Grand Finalist GenoHack 2026)"/></p>
 
-<p align="center"><sub><a href="https://github.com/FathirThoriq/Polter">Polter</a> · <a href="https://github.com/FathirThoriq/Lyre">Lyre</a> · <a href="https://github.com/FathirThoriq/Retrocam98">RetroCam 98</a> · <a href="https://floodcare.my.id">FloodCare Mobile</a> · <a href="https://github.com/FathirThoriq/TIL">TIL</a></sub></p>
+<p align="center"><sub><a href="https://github.com/O2G-Main/PANTARA-v1">PANTARA</a> · <a href="https://github.com/O2G-Main/MilkGraph-Main">MilkGraph</a> · <a href="https://github.com/O2G-Main/AquaSeq-front">AquaSeq</a></sub></p>
 
 ---
 
