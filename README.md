@@ -13,6 +13,14 @@
 
 ---
 
+### Projects
+
+<p><img src="assets/projects.svg" width="100%" alt="Projects: Polter, Lyre, RetroCam 98, FloodCare Mobile, TIL"/></p>
+
+<p align="center"><sub><a href="https://github.com/FathirThoriq/Polter">Polter</a> · <a href="https://github.com/FathirThoriq/Lyre">Lyre</a> · <a href="https://github.com/FathirThoriq/Retrocam98">RetroCam 98</a> · <a href="https://floodcare.my.id">FloodCare Mobile</a> · <a href="https://github.com/FathirThoriq/TIL">TIL</a></sub></p>
+
+---
+
 ### Technologies
 
 <p><img src="assets/tech-row.svg" width="100%" alt="Java JavaScript PHP Python Dart HTML5 CSS3 GitHub VSCode"/></p>
